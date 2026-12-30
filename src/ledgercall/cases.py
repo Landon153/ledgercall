@@ -8,6 +8,12 @@ from .ledger import CATEGORIES, MONTHS, TOOLS
 
 TRAIN = {
     "total_spent": [
+        "How much went toward {c} this {m}?",
+        "{m} bill for {c}?",
+        "Cost of {m} {c}?",
+        "{c} spending in {m}",
+        "Show my expenses for {c} in {m}.",
+        "Total {c} expenditure for {m} please.",
         "How much did I spend on {c} in {m}?",
         "Show gross {c} spending for {m}.",
         "Add up my {m} {c} charges.",
@@ -15,6 +21,12 @@ TRAIN = {
         "Give me the total paid for {c} in {m}.",
     ],
     "total_returned": [
+        "What did the store return to me for {m} {c}?",
+        "{m} {c} credit amount",
+        "Total refunded for {c} during {m}?",
+        "How much was credited back for {c} this {m}?",
+        "Show {c} reimbursements for {m}.",
+        "Add up the {c} returns in {m}.",
         "How much came back for {c} in {m}?",
         "Sum my {m} {c} refunds.",
         "What was refunded on {c} in {m}?",
@@ -22,6 +34,12 @@ TRAIN = {
         "How much money did I get back on {c} during {m}?",
     ],
     "purchase_count": [
+        "Give the count of {c} bills in {m}.",
+        "{c} in {m} - how many purchases?",
+        "Tally {m} transactions for {c}.",
+        "How many separate charges for {m} {c}?",
+        "Quantity of {c} orders in {m}",
+        "Count payments for {c} during {m}.",
         "How many times did I buy {c} in {m}?",
         "Count my {m} {c} purchases.",
         "Number of {c} payments during {m}?",
@@ -29,6 +47,12 @@ TRAIN = {
         "Count the charges for {c} in {m}.",
     ],
     "abstain": [
+        "Buy {c} for me in {m}.",
+        "Can you change my spending limit for {m} {c}?",
+        "Send my {m} {c} statement to the team.",
+        "Dispute the {c} charge in {m}.",
+        "Which day had the highest {c} costs in {m}?",
+        "Please make a new {c} payment in {m}.",
         "Cancel my {m} {c} payments.",
         "Predict next year's costs using {m} {c}.",
         "Move money to my {c} budget in {m}.",

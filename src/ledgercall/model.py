@@ -61,7 +61,7 @@ class Router:
         return TOOLS[index.item()], score.item()
 
 
-def train(out: Path, local=None, device="cpu", epochs=2, batch_size=8, seed=17):
+def train(out: Path, local=None, device="cpu", epochs=3, batch_size=8, seed=17):
     if min(epochs, batch_size) < 1:
         raise ValueError("Epochs and batch size must be positive")
     out.mkdir(parents=True, exist_ok=False)
