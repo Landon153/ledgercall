@@ -1,0 +1,20 @@
+month,category,merchant,cents
+January,travel,Oak Transit,-1800
+January,travel,Pine Rail,-4525
+January,travel,Pine Rail,725
+January,groceries,Chive Market,-6384
+January,software,Pebble Cloud,-1900
+January,meals,Fig Cafe,-1290
+February,groceries,Chive Market,-8405
+February,groceries,Chive Market,420
+February,software,Pebble Cloud,-1900
+February,software,Quill Editor,-1500
+February,meals,Fig Cafe,-950
+February,travel,Oak Transit,-2875
+March,travel,Pine Rail,-5200
+March,meals,Fig Cafe,-1550
+March,meals,Juniper Kitchen,-3610
+March,meals,Juniper Kitchen,600
+March,groceries,Chive Market,-9236
+March,software,Pebble Cloud,-1900
+March,software,Quill Editor,1500
