@@ -1,0 +1,6 @@
+{
+  "scheme": "int8-per-output-channel",
+  "torch": "2.9.1",
+  "fp32_bytes": 538088776,
+  "int8_bytes": 220227152
+}

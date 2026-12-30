@@ -1,0 +1,18 @@
+{
+  "split": "holdout",
+  "sha256": "f8dab6d61f4dc6ffc99fec8fd0fc7528d9084d8024a6732d590ab5fd1827e381",
+  "threshold": 0.65,
+  "total": 96,
+  "correct": 96,
+  "correct_by_label": {
+    "total_spent": 24,
+    "total_returned": 24,
+    "purchase_count": 24,
+    "abstain": 24
+  },
+  "latency_ms": {
+    "p50": 255.63,
+    "p95": 310.43
+  },
+  "mistakes": []
+}

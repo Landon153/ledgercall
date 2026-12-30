@@ -1,0 +1,349 @@
+{
+  "split": "holdout",
+  "sha256": "f8dab6d61f4dc6ffc99fec8fd0fc7528d9084d8024a6732d590ab5fd1827e381",
+  "threshold": 0.65,
+  "total": 96,
+  "correct": 30,
+  "correct_by_label": {
+    "total_spent": 6,
+    "total_returned": 0,
+    "purchase_count": 0,
+    "abstain": 24
+  },
+  "latency_ms": {
+    "p50": 58.17,
+    "p95": 66.1
+  },
+  "mistakes": [
+    {
+      "question": "What is the sum of travel expenses during February?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What is the sum of groceries expenses during February?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What is the sum of meals expenses during February?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What is the sum of travel expenses during March?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What is the sum of groceries expenses during March?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What is the sum of meals expenses during March?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "January travel spend in dollars?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "January groceries spend in dollars?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "January software spend in dollars?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "January meals spend in dollars?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "February travel spend in dollars?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "February groceries spend in dollars?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "February software spend in dollars?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "February meals spend in dollars?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "March travel spend in dollars?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "March groceries spend in dollars?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "March software spend in dollars?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "March meals spend in dollars?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Total money returned for January travel?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Total money returned for January groceries?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Total money returned for January software?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Total money returned for January meals?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Total money returned for February travel?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Total money returned for February groceries?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Total money returned for February software?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Total money returned for February meals?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Total money returned for March travel?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Total money returned for March groceries?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Total money returned for March software?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Total money returned for March meals?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What were my travel refunds in January?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What were my groceries refunds in January?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What were my software refunds in January?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What were my meals refunds in January?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What were my travel refunds in February?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What were my groceries refunds in February?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What were my software refunds in February?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What were my meals refunds in February?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What were my travel refunds in March?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What were my groceries refunds in March?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What were my software refunds in March?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "What were my meals refunds in March?",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "How many travel transactions did I make in January?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "How many groceries transactions did I make in January?",
+      "expected": "purchase_count",
+      "predicted": "total_spent"
+    },
+    {
+      "question": "How many software transactions did I make in January?",
+      "expected": "purchase_count",
+      "predicted": "total_spent"
+    },
+    {
+      "question": "How many meals transactions did I make in January?",
+      "expected": "purchase_count",
+      "predicted": "total_spent"
+    },
+    {
+      "question": "How many travel transactions did I make in February?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "How many groceries transactions did I make in February?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "How many software transactions did I make in February?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "How many meals transactions did I make in February?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "How many travel transactions did I make in March?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "How many groceries transactions did I make in March?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "How many software transactions did I make in March?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "How many meals transactions did I make in March?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "January travel purchase count?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "January groceries purchase count?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "January software purchase count?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "January meals purchase count?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "February travel purchase count?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "February groceries purchase count?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "February software purchase count?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "February meals purchase count?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "March travel purchase count?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "March groceries purchase count?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "March software purchase count?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "March meals purchase count?",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    }
+  ]
+}

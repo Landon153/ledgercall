@@ -1,7 +1,9 @@
 """Generate balanced routing examples. Entire sentence patterns belong to one split."""
 
+import csv
 import hashlib
 import json
+from importlib.resources import files
 from itertools import product
 
 from .ledger import CATEGORIES, MONTHS, TOOLS
@@ -70,6 +72,9 @@ HOLDOUT = {
 
 
 def examples(split: str) -> list[dict]:
+    if split == "challenge":
+        with files("ledgercall").joinpath("challenge.csv").open(encoding="utf-8") as stream:
+            return list(csv.DictReader(stream))
     patterns = {"train": TRAIN, "holdout": HOLDOUT}[split]
     return [
         {

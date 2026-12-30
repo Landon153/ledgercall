@@ -1,0 +1,15 @@
+{
+  "base": "smol-base",
+  "revision": null,
+  "train_sha256": "a829fee3007e41b8b8b0fb135bee22820cb30b414fb65789b12b3e5c8938cb32",
+  "seed": 17,
+  "batch_size": 8,
+  "epochs": 3,
+  "device": "mps",
+  "learning_rate": 0.0003,
+  "loss": [
+    0.9689349484714594,
+    0.10777381642180968,
+    0.0006434511091576882
+  ]
+}

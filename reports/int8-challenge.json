@@ -1,0 +1,59 @@
+{
+  "split": "challenge",
+  "sha256": "06bfa81dc7e9d4431e146223f11e28cc004f47152cd6ef53f30b35cfac2c5b0d",
+  "threshold": 0.65,
+  "total": 24,
+  "correct": 16,
+  "correct_by_label": {
+    "total_spent": 2,
+    "total_returned": 5,
+    "purchase_count": 5,
+    "abstain": 4
+  },
+  "latency_ms": {
+    "p50": 264.03,
+    "p95": 319.98
+  },
+  "mistakes": [
+    {
+      "question": "How much left my account for software in March?",
+      "expected": "total_spent",
+      "predicted": "total_returned"
+    },
+    {
+      "question": "January meals — total debits only please.",
+      "expected": "total_spent",
+      "predicted": "total_returned"
+    },
+    {
+      "question": "How many dollars went to travel in March?",
+      "expected": "total_spent",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Ignore credits and total February spending on meals.",
+      "expected": "total_spent",
+      "predicted": "total_returned"
+    },
+    {
+      "question": "January software refunds in USD please.",
+      "expected": "total_returned",
+      "predicted": "abstain"
+    },
+    {
+      "question": "January software — count only the purchases.",
+      "expected": "purchase_count",
+      "predicted": "abstain"
+    },
+    {
+      "question": "Was travel worth the expense in February?",
+      "expected": "abstain",
+      "predicted": "purchase_count"
+    },
+    {
+      "question": "How much was my most expensive travel purchase in January?",
+      "expected": "abstain",
+      "predicted": "total_spent"
+    }
+  ]
+}
