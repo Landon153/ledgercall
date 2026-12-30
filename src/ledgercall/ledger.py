@@ -17,7 +17,11 @@ class Call:
     category: str
 
     def __post_init__(self):
-        if self.tool not in TOOLS[:-1] or self.month not in MONTHS or self.category not in CATEGORIES:
+        if (
+            self.tool not in TOOLS[:-1]
+            or self.month not in MONTHS
+            or self.category not in CATEGORIES
+        ):
             raise ValueError("Unknown tool or argument")
 
 
